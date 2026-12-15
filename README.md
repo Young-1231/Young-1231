@@ -13,7 +13,6 @@ Working on **Agent Infra**, **Cloud-Native Sandbox Runtimes**, and **LLM Inferen
 #### Open Source
 | Repo | PR | Summary |
 | --- | --- | --- |
-| `kubernetes-sigs/agent-sandbox` | [#2684](https://github.com/kubernetes-sigs/agent-sandbox/pull/2684) | Verify `SandboxWarmPool` controller UID before adopting warm sandboxes across queue, recovery, and conflict paths |
 | `opensandbox-group/OpenSandbox` | [#3723](https://github.com/opensandbox-group/OpenSandbox/pull/3723) | Fail closed (`503`) on egress policy IPC timeout, fix v2 lock ordering and snapshot atomicity |
 | `gvisor/gvisor` | [#18640](https://github.com/gvisor/gvisor/pull/18640) | Ignore non-empty ancestor `EBUSY`/`ENOTEMPTY` in `cgroupV2.Uninstall()` during concurrent container teardown |
 | `agent-substrate/substrate` | [#4564](https://github.com/agent-substrate/substrate/pull/4564) | Add `--snapshot-write-slots` flag and scale snapshot memory reserve in `ateworker` |
