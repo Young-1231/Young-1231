@@ -9,3 +9,4 @@ Main stack: `Go`, `Python`, `Linux`, `Kubernetes`.
 
 #### Open Source
 - **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** — Contributor ([#3723](https://github.com/opensandbox-group/OpenSandbox/pull/3723), Fast Sandbox egress policy relay confirmation)
+- **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — Contributor ([#3901](https://github.com/vllm-project/aibrix/pull/3901), update existing prefixes at `maxPrefixesPerContext` in `SyncPrefixHashTable`).
