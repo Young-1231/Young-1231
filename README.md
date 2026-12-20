@@ -5,8 +5,9 @@ Focusing on **Agent Infra** — cloud-native sandbox runtimes, agent harnesses, 
 Main stack: `Go`, `Python`, `Linux`, `Kubernetes`.
 
 #### Project
-- **[AegisPlane-Fork](https://github.com/Young-1231/aegisplane)** — Stateful multi-tenant agent sandbox runtime (`gVisor` + `btrfs` CoW snapshots + S3 cold tier + PostgreSQL HA control plane) with MCP harnesses and KV-aware inference co-scheduling.
+- **[AegisPlane-Fork](https://github.com/Young-1231/aegisplane)** — Go runtime for persistent `gVisor` coding-agent sessions with `btrfs` checkpoints, PostgreSQL lifecycle fencing, protected-baseline patch export, MCP stdio, and a single-GPU `vLLM` inference gateway.
 
 #### Open Source
-- **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** — Contributor ([#3723](https://github.com/opensandbox-group/OpenSandbox/pull/3723), Fast Sandbox egress policy relay confirmation)
-- **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — Contributor ([#3901](https://github.com/vllm-project/aibrix/pull/3901), update existing prefixes at `maxPrefixesPerContext` in `SyncPrefixHashTable`).
+- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** — Contributor ([#75075](https://github.com/vllm-project/vllm/pull/75075), preserve per-request `counted_keys` across `CPUOffloadingManager.reset_cache` in KV offload)
+- **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — Contributor ([#3901](https://github.com/vllm-project/aibrix/pull/3901), allow updating existing prefixes at `maxPrefixesPerContext` in `SyncPrefixHashTable`)
+- **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** — Contributor ([#3723](https://github.com/opensandbox-group/OpenSandbox/pull/3723), wait for proxy confirmation of Fast Sandbox egress policy relay writes)
